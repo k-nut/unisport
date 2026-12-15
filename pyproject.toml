@@ -10,6 +10,6 @@ dependencies = [
     "flask-sqlalchemy==3.1.1",
     "gunicorn==27.0.1",
     "psycopg2==2.9.13",
-    "pytest==9.1.1",
+    "pytest==9.2.0",
     "sentry-sdk[flask]==3.0.2",
 ]
